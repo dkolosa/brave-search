@@ -1,0 +1,5 @@
+name: brave-search
+version: "1.0"
+description: Brave Search API tool (web search provider)
+requires_env:
+  - BRAVE_API_KEY
