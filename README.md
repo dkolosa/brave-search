@@ -1,22 +1,16 @@
-# brave_search — Hermes Agent Plugin
+# brave-search — Hermes Agent Plugin
 
-Adds a `brave_search` tool to Hermes that lets the agent search the web via the [Brave Search API](https://brave.com/search/api/).
+Adds a `brave-search` tool to Hermes that lets the agent search the web via the [Brave Search API](https://brave.com/search/api/).
 
----
-
-## Prerequisites
-
-- Hermes Agent installed (`hermes --version` works)
-- A Brave Search API key — get one free at [brave.com/search/api](https://brave.com/search/api/)
 
 ---
 
 ## Installation
 
-**1. Copy the plugin into Hermes's plugin directory:**
+**1. Copy the plugin into Hermes's plugin directory and enable:**
 
 ```bash
-cp -r brave_search ~/.hermes/plugins/
+cp -r brave-search ~/.hermes/plugins/
 
 hermes plugins enable brave-search
 
@@ -50,11 +44,9 @@ Plugins (1):
 ```
 
 ---
-## - 
+## Notes 
 
 Plugins are disabled by default for security — you must explicitly enable them.
-
-Test it: hermes chat → "Use brave_search for 'latest AI news in Texas'".
 
 ---
 ## Usage
